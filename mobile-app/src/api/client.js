@@ -41,7 +41,7 @@ const api = axios.create({
   baseURL: API_URL,
   // Don't force a global Content-Type; it breaks multipart boundary generation on RN.
   headers: {},
-  timeout: 10000, // 10 second timeout
+  timeout: 60000, // 60 second timeout — Render free tier cold starts can take 30-50s
 });
 
 // Log all requests for debugging
