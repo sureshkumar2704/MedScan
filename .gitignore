@@ -1,0 +1,9 @@
+backend/target/
+backend/.idea/
+node_modules/
+.expo/
+dist/
+build/
+.env
+__pycache__/
+*.log
