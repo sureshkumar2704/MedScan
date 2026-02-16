@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "mobile-app",
-    "slug": "mobile-app",
+    "name": "MedScan",
+    "slug": "medscan",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -28,12 +28,15 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "package": "com.anonymous.mobileapp",
+      "package": "com.medscan.app",
       "usesCleartextTraffic": true
     },
     "extra": {
-      "apiUrl": "",
-      "mlUrl": ""
+      "apiUrl": "https://medscan-8emf.onrender.com/api",
+      "mlUrl": "",
+      "eas": {
+        "projectId": "eec5bd29-699a-4c32-b4ad-2b36a15d6ff3"
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
