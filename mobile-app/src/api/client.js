@@ -25,11 +25,14 @@ function normalizeBaseUrl(url) {
   return url.endsWith('/') ? url.slice(0, -1) : url;
 }
 
+const PRODUCTION_API_URL = 'https://medscan-8emf.onrender.com/api';
+
 const configuredApiUrl = normalizeBaseUrl(getExtraString('apiUrl'));
 const configuredMlUrl = normalizeBaseUrl(getExtraString('mlUrl'));
 
 export const BASE_IP = getDefaultBaseIP();
-export const API_URL = configuredApiUrl ?? `http://${BASE_IP}:8080/api`;
+// For release builds (APK), prefer: configured URL > production URL > local fallback
+export const API_URL = configuredApiUrl ?? PRODUCTION_API_URL;
 export const ML_URL = configuredMlUrl ?? `http://${BASE_IP}:8000`;
 
 console.log('Platform:', Platform.OS, '| API URL:', API_URL, '| ML URL:', ML_URL);
